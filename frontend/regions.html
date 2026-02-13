@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treks by Region - Mimchaam Treks</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/regions.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Quick inline styles for demo */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header (Same as index.html) -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/mimchaam_logo.jpg" alt="Mimchaam Treks Logo">
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="regions.html" class="active">Regions</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li class="nav-icons">
+                        <a href="https://wa.me/9808079884" class="icon-link">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="mailto:mimchaamtrekking@gmail.com" class="icon-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Regions Hero Section -->
+    <section class="regions-hero" 
+         style="background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                url('images/img1.jpg') center/cover no-repeat;">
+    <div class="regions-hero-content">
+        <h1>Explore Nepal's Majestic Regions</h1>
+        <p>Discover diverse trekking adventures across Nepal's breathtaking Himalayan landscapes.</p>
+    </div>
+</section>
+
+    <!-- Regions Container -->
+    <section class="regions-container">
+        <div class="container-narrow">
+            
+            <!-- Annapurna Region Card -->
+            <div class="region-card">
+                <div class="region-header region-annapurna">
+                    <h2>Annapurna Region</h2>
+                    <p class="region-description">Home to some of the world's highest peaks and diverse landscapes ranging from subtropical forests to alpine meadows.</p>
+                    <div class="region-stats">
+                        <div class="stat-item">
+                            <i class="fas fa-mountain stat-icon"></i>
+                            <div>
+                                <div class="stat-value">8,091m</div>
+                                <div class="stat-label">Highest Peak</div>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-calendar-alt stat-icon"></i>
+                            <div>
+                                <div class="stat-value">2-21 Days</div>
+                                <div class="stat-label">Trek Duration</div>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-tree stat-icon"></i>
+                            <div>
+                                <div class="stat-value">Conservation</div>
+                                <div class="stat-label">Protected Area</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="treks-container">
+                    <!-- Classic Treks -->
+                    <div class="trek-type">
+                        <h3>Classic Treks</h3>
+                        <div class="trek-options">
+                            <div class="trek-option">
+                                <a href="trek-itinerary/annapurna-circuit.html">
+                                    <h4>Annapurna Circuit Trek</h4>
+                                    <span class="trek-duration">15-21 Days</span>
+                                    <span class="trek-difficulty difficulty-challenging">Challenging</span>
+                                    <div class="trek-details">
+                                        Complete circuit around Annapurna Massif, crossing Thorong La Pass (5,416m)
+                                    </div>
+                                    <ul class="trek-highlights">
+                                        <li>Thorong La Pass crossing</li>
+                                        <li>Muktinath Temple</li>
+                                        <li>Natural hot springs</li>
+                                    </ul>
+                                    <span class="trek-cta">View Itinerary <i class="fas fa-arrow-right"></i></span>
+                                </a>
+                            </div>
+                            
+                            <div class="trek-option">
+                                <a href="trek-itinerary/annapurna-base-camp.html">
+                                    <h4>Annapurna Base Camp Trek</h4>
+                                    <span class="trek-duration">10-14 Days</span>
+                                    <span class="trek-difficulty difficulty-moderate">Moderate</span>
+                                    <div class="trek-details">
+                                        Journey to the base of Annapurna I (8,091m) through diverse landscapes
+                                    </div>
+                                    <ul class="trek-highlights">
+                                        <li>Annapurna Sanctuary</li>
+                                        <li>Machhapuchhre Base Camp</li>
+                                        <li>Gurung villages</li>
+                                    </ul>
+                                    <span class="trek-cta">View Itinerary <i class="fas fa-arrow-right"></i></span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Short Treks -->
+                    <div class="trek-type">
+                        <h3>Short Treks</h3>
+                        <div class="trek-options">
+                            <div class="trek-option">
+                                <a href="trek-itinerary/poon-hill.html">
+                                    <h4>Poon Hill Trek</h4>
+                                    <span class="trek-duration">4-6 Days</span>
+                                    <span class="trek-difficulty difficulty-easy">Easy</span>
+                                    <div class="trek-details">
+                                        Famous sunrise view over Annapurna and Dhaulagiri ranges
+                                    </div>
+                                    <ul class="trek-highlights">
+                                        <li>Poon Hill sunrise</li>
+                                        <li>Ghandruk village</li>
+                                        <li>Rhododendron forests</li>
+                                    </ul>
+                                    <span class="trek-cta">View Itinerary <i class="fas fa-arrow-right"></i></span>
+                                </a>
+                            </div>
+                            
+                            <div class="trek-option">
+                                <a href="trek-itinerary/mardi-himal.html">
+                                    <h4>Mardi Himal Trek</h4>
+                                    <span class="trek-duration">5-8 Days</span>
+                                    <span class="trek-difficulty difficulty-moderate">Moderate</span>
+                                    <div class="trek-details">
+                                        Off-the-beaten-path trek with stunning views of Mardi Himal and Machhapuchhre
+                                    </div>
+                                    <ul class="trek-highlights">
+                                        <li>Mardi Himal Base Camp</li>
+                                        <li>Less crowded trails</li>
+                                        <li>Forest camps</li>
+                                    </ul>
+                                    <span class="trek-cta">View Itinerary <i class="fas fa-arrow-right"></i></span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Everest Region Card -->
+            <div class="region-card">
+                <div class="region-header region-everest">
+                    <h2>Everest Region</h2>
+                    <p class="region-description">Home to Mount Everest, the world's highest peak, and the legendary Sherpa culture in the Khumbu Valley.</p>
+                    <div class="region-stats">
+                        <div class="stat-item">
+                            <i class="fas fa-mountain stat-icon"></i>
+                            <div>
+                                <div class="stat-value">8,848m</div>
+                                <div class="stat-label">Highest Peak</div>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-calendar-alt stat-icon"></i>
+                            <div>
+                                <div class="stat-value">12-18 Days</div>
+                                <div class="stat-label">Trek Duration</div>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-home stat-icon"></i>
+                            <div>
+                                <div class="stat-value">Lodges</div>
+                                <div class="stat-label">Teahouse Trekking</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="treks-container">
+                    <!-- Classic Everest Treks -->
+                    <div class="trek-type">
+                        <h3>Everest Treks</h3>
+                        <div class="trek-options">
+                            <div class="trek-option">
+                                <a href="trek-itinerary/everest-base-camp.html">
+                                    <h4>Everest Base Camp Trek</h4>
+                                    <span class="trek-duration">14-16 Days</span>
+                                    <span class="trek-difficulty difficulty-challenging">Challenging</span>
+                                    <div class="trek-details">
+                                        Journey to the base of the world's highest mountain, Everest (8,848m)
+                                    </div>
+                                    <ul class="trek-highlights">
+                                        <li>Kala Patthar view point</li>
+                                        <li>Everest Base Camp</li>
+                                        <li>Tengboche Monastery</li>
+                                    </ul>
+                                    <span class="trek-cta">View Itinerary <i class="fas fa-arrow-right"></i></span>
+                                </a>
+                            </div>
+                            
+                            <div class="trek-option">
+                                <a href="trek-itinerary/everest-view.html">
+                                    <h4>Everest View Trek</h4>
+                                    <span class="trek-duration">7-9 Days</span>
+                                    <span class="trek-difficulty difficulty-moderate">Moderate</span>
+                                    <div class="trek-details">
+                                        Shorter trek with magnificent Everest views, perfect for limited time
+                                    </div>
+                                    <ul class="trek-highlights">
+                                        <li>Namche Bazaar</li>
+                                        <li>Everest View Hotel</li>
+                                        <li>Sherpa Museum</li>
+                                    </ul>
+                                    <span class="trek-cta">View Itinerary <i class="fas fa-arrow-right"></i></span>
+                                </a>
+                            </div>
+                            
+                            <div class="trek-option">
+                                <a href="trek-itinerary/three-passes.html">
+                                    <h4>Three Passes Trek</h4>
+                                    <span class="trek-duration">18-21 Days</span>
+                                    <span class="trek-difficulty difficulty-challenging">Expert</span>
+                                    <div class="trek-details">
+                                        Adventurous circuit crossing Kongma La, Cho La, and Renjo La passes
+                                    </div>
+                                    <ul class="trek-highlights">
+                                        <li>Three high passes</li>
+                                        <li>Gokyo Lakes</li>
+                                        <li>Island Peak view</li>
+                                    </ul>
+                                    <span class="trek-cta">View Itinerary <i class="fas fa-arrow-right"></i></span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Langtang Region Card -->
+            <div class="region-card">
+                <div class="region-header region-langtang">
+                    <h2>Langtang Region</h2>
+                    <p class="region-description">Closest trekking region to Kathmandu, known as the "Valley of Glaciers" with rich Tamang culture.</p>
+                    <div class="region-stats">
+                        <div class="stat-item">
+                            <i class="fas fa-mountain stat-icon"></i>
+                            <div>
+                                <div class="stat-value">7,227m</div>
+                                <div class="stat-label">Highest Peak</div>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-calendar-alt stat-icon"></i>
+                            <div>
+                                <div class="stat-value">7-14 Days</div>
+                                <div class="stat-label">Trek Duration</div>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-paw stat-icon"></i>
+                            <div>
+                                <div class="stat-value">Wildlife</div>
+                                <div class="stat-label">Red Panda Habitat</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="treks-container">
+                    <div class="trek-type">
+                        <h3>Langtang Treks</h3>
+                        <div class="trek-options">
+                            <div class="trek-option">
+                                <a href="trek-itinerary/langtang-valley.html">
+                                    <h4>Langtang Valley Trek</h4>
+                                    <span class="trek-duration">10-12 Days</span>
+                                    <span class="trek-difficulty difficulty-moderate">Moderate</span>
+                                    <div class="trek-details">
+                                        Scenic valley trek with close mountain views and Tibetan Buddhist culture
+                                    </div>
+                                    <ul class="trek-highlights">
+                                        <li>Langtang Valley</li>
+                                        <li>Kyanjin Gompa</li>
+                                        <li>Tamang heritage</li>
+                                    </ul>
+                                    <span class="trek-cta">View Itinerary <i class="fas fa-arrow-right"></i></span>
+                                </a>
+                            </div>
+                            
+                            <div class="trek-option">
+                                <a href="trek-itinerary/langtang-gosaikunda.html">
+                                    <h4>Langtang Gosaikunda Trek</h4>
+                                    <span class="trek-duration">12-15 Days</span>
+                                    <span class="trek-difficulty difficulty-challenging">Challenging</span>
+                                    <div class="trek-details">
+                                        Combine Langtang Valley with sacred Gosaikunda Lake pilgrimage
+                                    </div>
+                                    <ul class="trek-highlights">
+                                        <li>Gosaikunda Lake</li>
+                                        <li>Laurebina Pass</li>
+                                        <li>Hindu pilgrimage site</li>
+                                    </ul>
+                                    <span class="trek-cta">View Itinerary <i class="fas fa-arrow-right"></i></span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Mustang Region Card -->
+            <div class="region-card">
+                <div class="region-header region-mustang">
+                    <h2>Mustang Region</h2>
+                    <p class="region-description">The "Forbidden Kingdom" with Tibetan culture, ancient monasteries, and unique desert-like landscapes.</p>
+                    <div class="region-stats">
+                        <div class="stat-item">
+                            <i class="fas fa-archway stat-icon"></i>
+                            <div>
+                                <div class="stat-value">Kingdom</div>
+                                <div class="stat-label">Restricted Area</div>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-calendar-alt stat-icon"></i>
+                            <div>
+                                <div class="stat-value">10-16 Days</div>
+                                <div class="stat-label">Trek Duration</div>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-water stat-icon"></i>
+                            <div>
+                                <div class="stat-value">Rain Shadow</div>
+                                <div class="stat-label">Arid Climate</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="treks-container">
+                    <div class="trek-type">
+                        <h3>Mustang Treks</h3>
+                        <div class="trek-options">
+                            <div class="trek-option">
+                                <a href="trek-itinerary/upper-mustang.html">
+                                    <h4>Upper Mustang Trek</h4>
+                                    <span class="trek-duration">14-16 Days</span>
+                                    <span class="trek-difficulty difficulty-moderate">Moderate</span>
+                                    <div class="trek-details">
+                                        Journey to the ancient kingdom of Lo with unique Tibetan culture
+                                    </div>
+                                    <ul class="trek-highlights">
+                                        <li>Lo Manthang</li>
+                                        <li>Ancient monasteries</li>
+                                        <li>Desert landscape</li>
+                                    </ul>
+                                    <span class="trek-cta">View Itinerary <i class="fas fa-arrow-right"></i></span>
+                                </a>
+                            </div>
+                            
+                            <div class="trek-option">
+                                <a href="trek-itinerary/lower-mustang.html">
+                                    <h4>Lower Mustang Trek</h4>
+                                    <span class="trek-duration">10-12 Days</span>
+                                    <span class="trek-difficulty difficulty-moderate">Moderate</span>
+                                    <div class="trek-details">
+                                        Explore the lower region with views of Annapurna and Dhaulagiri
+                                    </div>
+                                    <ul class="trek-highlights">
+                                        <li>Muktinath Temple</li>
+                                        <li>Jomsom</li>
+                                        <li>Kagbeni village</li>
+                                    </ul>
+                                    <span class="trek-cta">View Itinerary <i class="fas fa-arrow-right"></i></span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer (Same as index.html) -->
+    <footer class="footer">
+        <div class="footer-background"></div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <div class="contact-links">
+                        <a href="https://wa.me/9808079884" class="contact-link">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>9808079884</span>
+                        </a>
+                        <a href="mailto:mimchaamtrekking@gmail.com" class="contact-link">
+                            <i class="fas fa-envelope"></i>
+                            <span>mimchaamtrekking@gmail.com</span>
+                        </a>
+                        <a href="#" class="contact-link">
+                            <i class="fab fa-facebook"></i>
+                            <span>Mimchaam Trekking</span>
+                        </a>
+                        <a href="#" class="contact-link">
+                            <i class="fab fa-instagram"></i>
+                            <span>Mimchaam Trekking</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-center">
+                    <img src="images/logo.png" alt="Mimchaam Treks Logo" class="footer-logo">
+                </div>
+                <div class="footer-right"></div>
+            </div>
+            <div class="copyright">
+                <p>2025 © Mimchaam Treks</p>
+                <p>All rights reserved. All content on this site is protected and may not be used or reproduced without permission.</p>
+                <p>Website and Visuals by Smriti Rai</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple script to handle active navigation
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add active class to current page in navigation
+            const currentPage = window.location.pathname.split('/').pop();
+            const navLinks = document.querySelectorAll('.main-nav a');
+            
+            navLinks.forEach(link => {
+                if (link.getAttribute('href') === currentPage) {
+                    link.classList.add('active');
+                }
+            });
+            
+            // Smooth scroll for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if(targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if(targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

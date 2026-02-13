@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Mimchaam Trekking Adventures</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header (Same as other pages) -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/logo.png" alt="Mimchaam Treks Logo">
+                </a>
+            </div>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="regions.html">Regions</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li class="nav-icons">
+                        <a href="https://wa.me/9808079884" class="icon-link" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="mailto:mimchaamtrekking@gmail.com" class="icon-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Contact Hero Section -->
+    <section class="contact-hero">
+        <div class="container">
+            <div class="contact-hero-content">
+                <h1>Get in Touch</h1>
+                <p>We're here to help you plan your perfect Himalayan adventure</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Contact Section -->
+    <main class="contact-main">
+        <div class="container">
+            <div class="contact-wrapper">
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <h2>Contact Information</h2>
+                    <p class="contact-intro">Feel free to reach out to us through any of these channels. We typically respond within 24 hours.</p>
+                    
+                    <div class="contact-methods">
+                        <!-- WhatsApp -->
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="method-details">
+                                <h3>WhatsApp</h3>
+                                <p>Fastest response for immediate inquiries</p>
+                                <a href="https://wa.me/9808079884" class="contact-link" target="_blank">
+                                    +977 9808079884
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-details">
+                                <h3>Email</h3>
+                                <p>For detailed inquiries and documentation</p>
+                                <a href="mailto:mimchaamtrekking@gmail.com" class="contact-link">
+                                    mimchaamtrekking@gmail.com
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="method-details">
+                                <h3>Phone</h3>
+                                <p>Office hours: 9 AM - 6 PM (NST)</p>
+                                <a href="tel:+97711234567" class="contact-link">
+                                    +977 1 1234567
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Location -->
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="method-details">
+                                <h3>Visit Our Office</h3>
+                                <p>Thamel, Kathmandu, Nepal</p>
+                                <span class="contact-text">Near Kathmandu Guest House</span>
+                            </div>
+                        </div>
+
+                        <!-- Social Media -->
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-share-alt"></i>
+                            </div>
+                            <div class="method-details">
+                                <h3>Social Media</h3>
+                                <p>Follow us for updates and inspiration</p>
+                                <div class="social-icons">
+                                    <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                                    <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-section">
+                    <div class="form-container">
+                        <h2>Send Us a Message</h2>
+                        <p class="form-intro">Fill out the form below and we'll get back to you as soon as possible.</p>
+                        
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Full Name <span class="required">*</span></label>
+                                <input type="text" id="name" name="name" required placeholder="Your full name">
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email Address <span class="required">*</span></label>
+                                    <input type="email" id="email" name="email" required placeholder="your@email.com">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="phone">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone" placeholder="+977 98XXXXXXXX">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="country">Country</label>
+                                <select id="country" name="country">
+                                    <option value="">Select your country</option>
+                                    <option value="nepal">Nepal</option>
+                                    <option value="india">India</option>
+                                    <option value="usa">United States</option>
+                                    <option value="uk">United Kingdom</option>
+                                    <option value="australia">Australia</option>
+                                    <option value="germany">Germany</option>
+                                    <option value="france">France</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Subject <span class="required">*</span></label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Select inquiry type</option>
+                                    <option value="trek_inquiry">Trek Inquiry</option>
+                                    <option value="booking">Booking Request</option>
+                                    <option value="custom_trek">Custom Trek Planning</option>
+                                    <option value="group_booking">Group Booking</option>
+                                    <option value="guide_service">Guide Service</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="trek">Interested Trek (Optional)</label>
+                                <select id="trek" name="trek">
+                                    <option value="">Select a trek</option>
+                                    <option value="annapurna">Annapurna Circuit</option>
+                                    <option value="everest">Everest Base Camp</option>
+                                    <option value="langtang">Langtang Valley</option>
+                                    <option value="mustang">Upper Mustang</option>
+                                    <option value="manaslu">Manaslu Circuit</option>
+                                    <option value="not_sure">Not sure yet</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="participants">Number of Participants</label>
+                                <input type="number" id="participants" name="participants" min="1" max="20" placeholder="1">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="preferred_date">Preferred Trek Date (Optional)</label>
+                                <input type="month" id="preferred_date" name="preferred_date">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Your Message <span class="required">*</span></label>
+                                <textarea id="message" name="message" required placeholder="Tell us about your trekking plans, questions, or requirements..."></textarea>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <input type="checkbox" id="newsletter" name="newsletter">
+                                <label for="newsletter">Subscribe to our newsletter for trekking tips and special offers</label>
+                            </div>
+
+                            <button type="submit" class="submit-btn">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+
+                            <div id="formMessage" class="form-message"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Map Section -->
+        <section class="map-section">
+            <div class="container">
+                <h2>Find Our Office</h2>
+                <p class="section-subtitle">Visit us in Thamel, Kathmandu's tourist hub</p>
+                
+                <div class="map-container">
+                    <!-- Google Maps Embed (Replace with your actual embed code) -->
+                    <div class="map-placeholder">
+                        <div class="map-info">
+                            <h3><i class="fas fa-map-marker-alt"></i> Our Location</h3>
+                            <p><strong>Address:</strong> Thamel, Kathmandu 44600, Nepal</p>
+                            <p><strong>Landmark:</strong> Near Kathmandu Guest House, opposite Fire & Ice Restaurant</p>
+                            <p><strong>Hours:</strong> Sunday - Friday, 9:00 AM - 6:00 PM</p>
+                            <p><strong>Note:</strong> We recommend calling before visiting during peak season</p>
+                        </div>
+                        
+                        <!-- You'll replace this with actual Google Maps embed code -->
+                        <div class="map-image">
+                            <img src="images/map-placeholder.jpg" alt="Map location placeholder">
+                            <div class="map-overlay">
+                                <p>Google Maps integration will be added here</p>
+                                <small>Replace with: &lt;iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3532.156770194911!2d85.3105483150561!3d27.709135982791513!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb1908434cb3c5%3A0x1b9b6c5e6c5b5c5c!2sThamel%2C%20Kathmandu%2044600%2C%20Nepal!5e0!3m2!1sen!2snp!4v1621234567890!5m2!1sen!2snp"&gt;&lt;/iframe&gt;</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <div class="container">
+                <h2>Frequently Asked Questions</h2>
+                <p class="section-subtitle">Quick answers to common questions</p>
+                
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            What's the best way to contact you for urgent inquiries?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>For urgent matters, WhatsApp is the fastest way to reach us. We typically respond within minutes during office hours (9 AM - 6 PM NST).</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            How long does it take to get a response?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We respond to all inquiries within 24 hours. WhatsApp messages are answered fastest, followed by email. During peak season (March-May, September-November), response times may be slightly longer.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            Do you provide trek quotations?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes! Please use the contact form above with details about your preferred trek, group size, and dates. We'll provide a detailed quotation within 24 hours.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            What information should I include in my inquiry?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Please include: 1) Preferred trek/region, 2) Number of participants, 3) Preferred dates, 4) Fitness levels, 5) Any special requirements. The more details you provide, the better we can assist you.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (Same as other pages) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Mimchaam Trekking Adventures</h3>
+                    <p>Experience the majestic Himalayas with expert guides and unforgettable journeys.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Thamel, Kathmandu, Nepal</p>
+                    <p><i class="fas fa-phone"></i> +977-1-1234567</p>
+                    <p><i class="fas fa-envelope"></i> info@mimchaamtreks.com</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 Mimchaam Trekking Adventures. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/9808079884" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Contact Page JavaScript -->
+    <script src="js/contact.js"></script>
+</body>
+</html>
